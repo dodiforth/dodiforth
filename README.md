@@ -7,17 +7,13 @@ I have honed my skills through continous learning and practical experience. I've
 Currently : Day time French-Korean interpreter at CDG 🛫 & Night time developer 🧑🏻‍💻
 Based in Paris 🇫🇷
 ```
-for iOS Development 🛠️
+for 🛠️
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/Swift-FC8019?style=plastic&logo=Swift&logoColor=F05138"/></a>
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/SwiftUI-004466?style=plastic&logo=Swift&logoColor=1062FB"/></a>
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/UIKit-2396F3?style=plastic&logo=UIKit&logoColor=1062FB"/></a>
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/Dart-0175C2?style=plastic&logo=Dart&logoColor=FFFFFF"/></a>
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/Flutter-02569B?style=plastic&logo=Flutter&logoColor=FFFFFF"/></a>
 > <a href="" target="_blank"><img src="https://img.shields.io/badge/Firebase-DD2C00?style=plastic&logo=firebase&logoColor=FFFFFF"/></a>
-
-for Full Stack Web Development 🛠️
-> <a href="" target="_blank"><img src="https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=FFFFFF"/></a>
-> <a href="" target="_blank"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=plastic&logo=supabase&logoColor=FFFFFF"/></a>
 -----------
 ## Contact & Profiles 🌐:
 - **GitHub**: [github.com/dodiforth](https://github.com/dodiforth)
